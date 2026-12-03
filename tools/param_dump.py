@@ -10,7 +10,7 @@ from tools import common
 
 # Printed after the dump, to compare with what was verified on Windows.
 KEY = ["FRAME_CLASS", "FRAME_TYPE", "MOT_PWM_TYPE", "BRD_SAFETY_DEFLT",
-       "BATT_MONITOR", "BATT_VOLT_MULT", "BATT_AMP_PERVLT", "ARMING_CHECK"]
+       "BATT_MONITOR", "BATT_VOLT_MULT", "BATT_AMP_PERVLT", "ARMING_SKIPCHK"]
 
 if len(sys.argv) != 2 or not re.fullmatch(r"[a-z0-9-]+", sys.argv[1]):
     sys.exit("usage: python -m tools.param_dump <label>   e.g. baseline, before-rc-cal")
