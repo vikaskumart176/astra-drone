@@ -1,0 +1,23 @@
+log: logs/2026-12-03/health/140936_health_check.txt
+port: /dev/serial/by-id/usb-ArduPilot_Pixhawk1_270048000351333239393630-if00
+waiting for heartbeat...
+connected: sys 1 comp 0
+mode: STABILIZE
+armed: False
+firmware: 4.7.1
+BATT: 0.04 V  0.06 A
+BATT: 0.04 V  0.06 A
+BATT: 0.05 V  0.07 A
+BATT: 0.04 V  0.06 A
+TEXT: PreArm: RC not found
+TEXT: PreArm: Battery 1 below minimum arming voltage
+BATT: 0.04 V  0.06 A
+
+sensors:
+  gyro  : OK
+  accel : OK
+  mag   : not present
+  baro  : OK
+  gps   : not present
+  rc    : not present
+  ahrs  : OK

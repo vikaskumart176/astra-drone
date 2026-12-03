@@ -1,0 +1,176 @@
+log: logs/2026-12-03/motors/152401_motor_test.txt
+PROPS OFF. Front = direction of the Pixhawk arrow.
+Type 'yes' if all props are off: yes
+port: /dev/serial/by-id/usb-ArduPilot_Pixhawk1_270048000351333239393630-if00
+waiting for heartbeat...
+connected: sys 1 comp 0
+
+a b c d   spin that position
+x         stop all
+t <pct>   throttle percent (1-30)
+s <sec>   run time (1-10)
+e         exit (Ctrl-C also stops all motors)
+
+[10% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[10% 2s] > d
+  spinning D front-left  (expect CW)
+  accepted
+[10% 2s] > b
+  spinning B rear-right  (expect CW)
+  accepted
+[10% 2s] > c
+  spinning C rear-left   (expect CCW)
+  accepted
+[10% 2s] > c
+  spinning C rear-left   (expect CCW)
+  no ack
+[10% 2s] > d
+  spinning D front-left  (expect CW)
+  accepted
+[10% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[10% 2s] > t 20
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  no ack
+[20% 2s] > b
+  spinning B rear-right  (expect CW)
+  accepted
+[20% 2s] > c
+  spinning C rear-left   (expect CCW)
+  accepted
+[20% 2s] > d
+  spinning D front-left  (expect CW)
+  accepted
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[20% 2s] > t 30
+[30% 2s] > b
+  spinning B rear-right  (expect CW)
+  no ack
+[30% 2s] > c
+  spinning C rear-left   (expect CCW)
+  accepted
+[30% 2s] > d
+  spinning D front-left  (expect CW)
+  accepted
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  no ack
+[30% 2s] > t 20
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[20% 2s] > t 30
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  no ack
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[30% 2s] > t 20
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  no ack
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  no ack
+[20% 2s] > t 10
+[10% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[10% 2s] > t 30
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  no ack
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[30% 2s] > t 20
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  no ack
+[20% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[20% 2s] > t 30
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[30% 2s] > b
+  spinning B rear-right  (expect CW)
+  no ack
+[30% 2s] > cc
+  ? a b c d / x / t <pct> / s <sec> / e
+[30% 2s] > c
+  spinning C rear-left   (expect CCW)
+  accepted
+[30% 2s] > d
+  spinning D front-left  (expect CW)
+  accepted
+[30% 2s] > a
+  spinning A front-right (expect CCW)
+  accepted
+[30% 2s] > s 10
+[30% 10s] > b
+  spinning B rear-right  (expect CW)
+  no ack
+[30% 10s] > t 50
+  throttle must be 1-30 on the bench
+[30% 10s] > 
+  Ctrl-C
+Ctrl-C
+  stop sent
+done
