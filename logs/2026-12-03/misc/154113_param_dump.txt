@@ -1,0 +1,15 @@
+log: logs/2026-12-03/misc/154113_param_dump.txt
+port: /dev/serial/by-id/usb-ArduPilot_Pixhawk1_270048000351333239393630-if00
+waiting for heartbeat...
+connected: sys 1 comp 0
+requesting all parameters...
+1001 parameters written to params/2026-12-03_baseline.param
+
+  FRAME_CLASS      1
+  FRAME_TYPE       1
+  MOT_PWM_TYPE     0
+  BRD_SAFETY_DEFLT 0
+  BATT_MONITOR     4
+  BATT_VOLT_MULT   11.08293
+  BATT_AMP_PERVLT  17
+  ARMING_CHECK     not found
